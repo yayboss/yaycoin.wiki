@@ -1,0 +1,1 @@
+# [YAYCOIN.NET](http://yaycoin.net/)
